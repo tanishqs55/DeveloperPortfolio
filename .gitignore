@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Operating system files
+.DS_Store
+.face
+
+# Temporary files
+*.tmp
