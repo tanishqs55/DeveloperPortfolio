@@ -1,0 +1,25 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Tanishq Verma
+Roll Number: 2601410079
+Date: Saturday 05 December 2026 12:45:05 PM IST
+
+CPU INFORMATION:
+CPU Model: 13th Gen Intel(R) Core(TM) i5-13500H
+CPU Cores: 12 physical cores per socket
+Logical CPUs: 16
+
+MEMORY INFORMATION:
+Total Memory: 15Gi
+Used Memory: 5.1Gi
+
+TOP 3 PROCESSES BY CPU USAGE:
+    PID COMMAND         %CPU
+   8021 spotify         65.1
+   7910 spotify         28.5
+   7837 chrome          20.5
+
+======================================
+Report generated successfully.
+======================================
