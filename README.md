@@ -38,7 +38,7 @@ A practical academic project demonstrating Linux system administration, shell au
 ## Links
 
 - **GitHub:** https://github.com/tanishqs55
-- **LinkedIn:** Add your LinkedIn profile URL here
+- **LinkedIn:** http://www.linkedin.com/in/tanishq-soni-a84a6b399
 
 ---
 
