@@ -43,3 +43,14 @@ A practical academic project demonstrating Linux system administration, shell au
 ---
 
 *Created as part of the B.Tech CSE – Cybersecurity coursework at K.R. Mangalam University.*
+
+## Screenshots
+
+### Backup Script Demonstration
+![Backup Script Demonstration](Screenshots/backup_demo.png)
+
+### GitHub Profile
+![GitHub Profile](Screenshots/github_profile.png)
+
+### LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
