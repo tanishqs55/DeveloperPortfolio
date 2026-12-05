@@ -1,0 +1,101 @@
+===== 1. HOME DIRECTORY CONTENTS =====
+total 290436
+drwx------ 39 kali kali      4096 Dec  5 12:29 .
+drwxr-xr-x  3 root root      4096 Oct 17 17:23 ..
+drwxr-xr-x  4 kali kali      4096 Dec  5 12:13 .anydesk
+drwxrwxr-x  3 kali kali      4096 Nov 21 23:26 Applications
+-rw-------  1 kali kali     40835 Dec  5 12:23 .bash_history
+-rw-r--r--  1 kali kali       220 Oct  8 13:07 .bash_logout
+-rw-r--r--  1 kali kali      5578 Dec  4 14:04 .bashrc
+-rw-r--r--  1 kali kali      3526 Oct  8 13:07 .bashrc.original
+drwx------ 24 kali kali      4096 Dec  4 13:56 .cache
+drwxrwxr-x  2 kali kali      4096 Nov  7 13:41 Compilation_Interpretation
+drwxr-xr-x 30 kali kali      4096 Dec  4 14:04 .config
+drwx------  6 kali kali      4096 Nov 24 19:44 .copilot
+drwxrwxr-x  2 kali kali      4096 Oct 29 13:16 cse103_backups
+drwxrwxr-x  4 kali kali      4096 Nov 21 20:52 cse103_lab
+drwxrwxr-x  7 kali kali      4096 Oct 29 13:19 cse103_organizer_test
+drwxr-xr-x 12 kali kali      4096 Nov 28 11:38 Desktop
+drwxrwxr-x  4 kali kali      4096 Dec  5 12:38 DeveloperPortfolio
+drwxrwxr-x  8 kali kali      4096 Dec  4 10:49 DeveloperPortfolio_Old
+-rw-rw-r--  1 kali kali   2168622 Oct 13 22:34 discord.deb
+-rw-r--r--  1 kali kali        35 Dec  4 13:56 .dmrc
+drwxr-xr-x  4 kali kali      4096 Dec  4 11:12 Documents
+drwxrwxr-x  3 kali kali      4096 Oct 30 13:38 .dotnet
+drwxr-xr-x  8 kali kali      4096 Dec  4 11:38 Downloads
+-rw-r--r--  1 kali kali     11759 Oct  8 13:07 .face
+lrwxrwxrwx  1 kali root         5 Oct  8 13:07 .face.icon -> .face
+-rw-rw-r--  1 kali kali        93 Dec  1 18:46 .gitconfig
+drwx------  3 kali kali      4096 Dec  4 13:56 .gnupg
+drwxrwxr-x  2 kali kali      4096 Oct 29 11:47 Html projects
+-rw-------  1 kali kali         0 Dec  4 13:56 .ICEauthority
+-rw-rw-r--  1 kali kali      5485 Nov 15 22:45 Introduction 40 seconds.txt
+drwxr-xr-x  4 kali kali      4096 Oct 20 14:42 .java
+-rw-r--r--  1 root root       236 Oct 16 12:47 kali.sources.backup
+drwxr-xr-x  5 kali kali      4096 Oct  8 13:08 .local
+drwxrwxr-x  3 kali kali      4096 Oct 20 14:42 .maltego
+drwxrwxr-x  5 kali kali      4096 Oct 16 13:57 .mozilla
+drwxrwxr-x 12 kali kali      4096 Nov  4 10:30 .msf4
+drwxr-xr-x  2 kali kali      4096 Oct  8 13:08 Music
+drwxrwxr-x  4 kali kali      4096 Nov 28 10:55 .npm
+drwxrwxr-x  8 kali kali      4096 Oct 16 19:46 .nxc
+drwxr-xr-x  3 kali kali      4096 Nov  9 22:06 Pictures
+drwx------  3 kali kali      4096 Nov 21 22:57 .pki
+drwxrwxr-x  3 kali kali      4096 Nov 21 22:57 Postman
+-rw-r--r--  1 kali kali       807 Oct  8 13:07 .profile
+drwxr-xr-x  3 kali kali      4096 Nov 15 15:58 Projects
+drwxr-xr-x  2 kali kali      4096 Oct  8 13:08 Public
+-rwxrwxr-x  1 kali kali       407 Oct 29 12:37 script1_hello.sh
+-rwxrwxr-x  1 kali kali       502 Oct 29 12:38 script2_loops.sh
+-rwxrwxr-x  1 kali kali       565 Oct 29 12:44 script3_functions.sh
+-rwxrwxr-x  1 kali kali       781 Oct 29 13:10 script4_backup.sh
+-rwxrwxr-x  1 kali kali       575 Oct 29 13:18 script5_organizer.sh
+-rwxrwxr-x  1 kali kali       743 Oct 29 13:24 script6_sysreport.sh
+drwx------  3 kali kali      4096 Dec  4 13:56 .ssh
+drwxrwxr-x  5 kali kali      4096 Nov  6 11:25 Storage_Analysis
+-rw-r--r--  1 kali kali         0 Oct  8 13:09 .sudo_as_admin_successful
+-rw-r--r--  1 root root       664 Oct 16 20:04 target_scan.gnmap
+-rw-r--r--  1 root root      1301 Oct 16 20:04 target_scan.nmap
+-rw-r--r--  1 root root     10095 Oct 16 20:04 target_scan.xml
+drwxr-xr-x  2 kali kali      4096 Oct  8 13:08 Templates
+drwxr-xr-x  4 kali kali      4096 Nov 15 16:48 Videos
+drwxrwxr-x  5 kali kali      4096 Nov 24 19:52 .vscode
+-rw-rw-r--  1 kali kali 294878630 Nov 17 14:27 vscode.deb
+drwxrwxr-x  3 kali kali      4096 Oct 22 11:13 .vscode-shared
+-rw-rw-r--  1 kali kali       212 Nov 24 21:07 .wget-hsts
+drwxrwxr-x 12 kali kali      4096 Dec  1 16:31 wifi-jammer
+-rw-------  1 kali kali        49 Dec  5 12:12 .Xauthority
+-rw-------  1 kali kali      9944 Dec  5 12:23 .xsession-errors
+-rw-------  1 kali kali      9376 Dec  4 14:29 .xsession-errors.old
+-rw-r--r--  1 kali kali       336 Oct  8 13:07 .zprofile
+-rw-r--r--  1 kali kali     10882 Dec  4 14:04 .zshrc
+
+===== 2. RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  28704 17328 ?        Ss   12:10   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    12:10   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    12:10   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   12:10   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   12:10   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   12:10   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   12:10   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   12:10   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I    12:10   0:00 [kworker/0:0-events]
+
+===== 3. DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+udev            7.6G     0  7.6G   0% /dev
+tmpfs           1.6G  1.8M  1.6G   1% /run
+/dev/nvme0n1p2  452G   70G  360G  17% /
+tmpfs           7.7G   70M  7.7G   1% /dev/shm
+efivarfs        160K  131K   25K  85% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           7.7G   42M  7.7G   1% /tmp
+/dev/nvme0n1p1  975M  324K  974M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.6G  128K  1.6G   1% /run/user/1001
+
+===== 4. MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.9Gi       8.1Gi       711Mi       3.4Gi        10Gi
+Swap:           15Gi          0B        15Gi
